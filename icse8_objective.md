@@ -1,0 +1,4 @@
+# ICSE 8 Maths objective and case-study wave, 27 Nov 2026
+Built 1,559 original questions (agents A1-A12, staging qb_stage_i8b), blind re-solved by 12 checkers, figures checked by 4 more. 1,543 inserted as approved (import_run icse8_maths_objective_2026-11-27, tags objective-wave, figure-svg, graph-based). 16 rejected: 11 near-duplicates/ambiguous (rids 440,188,1141,1147,1510,1525,1443,715,998 and others), 5 figure faults (419, 901, 582, 1499, 838, 1155, 1551). Rid 989 reworded (integer).
+Per chapter: 20 MCQ, 15 fill-blank, 15 true/false, 10 assertion-reason, 6 case-based (each with an SVG figure), plus 4-5 graph-based case studies in Ch 7-10 and 19-23. Ch 1-6, 11-18 have no natural graph, so none.
+Caveats: most checkers read SVG source rather than viewing renders; no web lookups were done (content is standard Class 8 scope); total ICSE 8 Maths approved is now about 2,294.
